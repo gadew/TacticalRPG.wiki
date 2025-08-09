@@ -1,1 +1,0 @@
-[The Shaggy Dev - The Navigation System of My Tactical Roguelike](https://www.youtube.com/watch?v=SY_liCRyngE)
